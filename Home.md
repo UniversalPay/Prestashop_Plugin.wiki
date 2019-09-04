@@ -20,5 +20,33 @@ Notes:
 
 ## Installation & Configuration
 1.	Install the module (universalpay.zip) like any PrestaShop module by going to Modules and Services > Module and Services page, click on the button ‘Add a new module’ on the top right, then select the evopayments.zip file from local and click on ‘Upload this module’ button.
+2.	Once installed you should see the message: "The module was successfully downloaded".
+3.	Then, click green Install button to install the module. Once you finish the installation, you will see the configuration page.
+4.	On the configuration page you will see the following form fields which must be populated. Please enter them with below values and click ‘Save’ button. All fields are required.
+### Integration Options Panel
+* Iframe/Redirect field: there are three options to choose: Iframe/Redirect/Hosted Payment page
+* Sandbox mode: enable the ‘YES’ for sandbox, otherwise, the ‘NO’ for live.
+* Refund possibility: enable the ‘YES’ for supporting ‘refund’ function in order detail page, otherwise, the ‘NO’ disables the refund functionality in order detail page 
+### EVO Connection Settings
+* Merchant ID: replace with your merchant ID, should be several digits e.g. 666888
+* Password: replace with your API password, should be several digits e.g. 1234
+* ID Brand: replace with your brand ID, should be several digits e.g. 222
 
+## Refunds
+To carry out a refund is simple.
+1.	Just go to the Orders > Orders, it will show all the finished order lists.
+2.	Click on the order which you want to make the refund, then it goes to the order detail page.
+3.	Scroll down to the ‘ORDERS FROM PAYMENT GATEWAY’ panel, and input amount to be refunded, then click on the button ‘MAKE REFUND’.
+4.	You will see the green ‘Order refunded’ message. This can be verified in the merchant's back office tool as well.
 
+## Security
+
+1. Do I need to use SSL/TLS on my payment pages?
+
+Yes, for a couple of reasons:
+* It's more secure. In particular, it significantly reduces your risk of being exposed to a man-in-the-middle attack.
+* Users correctly feel more comfortable sharing their payment information on pages visibly served over HTTPS. Your conversion rate is likely to be higher if your pages are served over SSL/TLS, too.
+
+2. What if I don't want to set up SSL/TLS yet?
+* You can test your page--but not live transactions--before installing your SSL/TLS certificate. You don't need to enable HTTPS until you're ready to go live.
+* To test live transactions without your own SSL/TLS certificate, you could host your site with a provider that provides a secure subdomain.
