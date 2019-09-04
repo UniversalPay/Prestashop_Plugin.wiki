@@ -20,6 +20,7 @@ Notes:
 
 ## Installation & Configuration
 1.	Install the module (universalpay.zip) like any PrestaShop module by going to Modules and Services > Module and Services page, click on the button ‘Add a new module’ on the top right, then select the evopayments.zip file from local and click on ‘Upload this module’ button.
+![install1 6](https://user-images.githubusercontent.com/20408449/64261172-00297500-cf24-11e9-9f40-8df8d5b04936.png)
 2.	Once installed you should see the message: "The module was successfully downloaded".
 3.	Then, click green Install button to install the module. Once you finish the installation, you will see the configuration page.
 4.	On the configuration page you will see the following form fields which must be populated. Please enter them with below values and click ‘Save’ button. All fields are required.
