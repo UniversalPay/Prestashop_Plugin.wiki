@@ -1,4 +1,4 @@
-Welcome to the prestashop_beta wiki!
+Welcome to the UniversalPay Prestashop Plugin wiki!
 
 # Installation Guides
 
